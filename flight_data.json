@@ -1,30 +1,30 @@
 {
-    "삿포로": {
+    "히로시마": {
         "1h": {
-            "flights": 8,
-            "pax": 1296
+            "flights": 0,
+            "pax": 0
         },
         "2h": {
             "flights": 0,
             "pax": 0
         },
         "3h": {
-            "flights": 2,
-            "pax": 324
+            "flights": 0,
+            "pax": 0
         }
     },
-    "오사카": {
+    "삿포로": {
         "1h": {
-            "flights": 2,
-            "pax": 324
+            "flights": 0,
+            "pax": 0
         },
         "2h": {
             "flights": 0,
             "pax": 0
         },
         "3h": {
-            "flights": 7,
-            "pax": 1134
+            "flights": 0,
+            "pax": 0
         }
     },
     "오이타": {
@@ -41,7 +41,7 @@
             "pax": 0
         }
     },
-    "센다이": {
+    "나가사키": {
         "1h": {
             "flights": 0,
             "pax": 0
@@ -55,28 +55,70 @@
             "pax": 0
         }
     },
-    "히로시마": {
+    "후쿠오카": {
         "1h": {
             "flights": 0,
             "pax": 0
         },
         "2h": {
-            "flights": 1,
-            "pax": 162
+            "flights": 0,
+            "pax": 0
         },
         "3h": {
             "flights": 0,
             "pax": 0
         }
     },
-    "오키나와": {
+    "마쓰야마": {
         "1h": {
             "flights": 0,
             "pax": 0
         },
         "2h": {
-            "flights": 1,
-            "pax": 162
+            "flights": 0,
+            "pax": 0
+        },
+        "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "다카마쓰": {
+        "1h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "2h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "가고시마": {
+        "1h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "2h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "도쿄": {
+        "1h": {
+            "flights": 7,
+            "pax": 1134
+        },
+        "2h": {
+            "flights": 4,
+            "pax": 648
         },
         "3h": {
             "flights": 1,
@@ -111,35 +153,7 @@
             "pax": 0
         }
     },
-    "마쓰야마": {
-        "1h": {
-            "flights": 1,
-            "pax": 162
-        },
-        "2h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "3h": {
-            "flights": 0,
-            "pax": 0
-        }
-    },
     "사가": {
-        "1h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "2h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "3h": {
-            "flights": 0,
-            "pax": 0
-        }
-    },
-    "니이가타": {
         "1h": {
             "flights": 0,
             "pax": 0
@@ -167,60 +181,60 @@
             "pax": 0
         }
     },
-    "후쿠오카": {
+    "시즈오카": {
         "1h": {
-            "flights": 1,
-            "pax": 162
+            "flights": 0,
+            "pax": 0
         },
         "2h": {
-            "flights": 1,
-            "pax": 162
+            "flights": 0,
+            "pax": 0
         },
         "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "센다이": {
+        "1h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "2h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "오키나와": {
+        "1h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "2h": {
+            "flights": 0,
+            "pax": 0
+        },
+        "3h": {
+            "flights": 0,
+            "pax": 0
+        }
+    },
+    "오사카": {
+        "1h": {
+            "flights": 7,
+            "pax": 1134
+        },
+        "2h": {
             "flights": 2,
             "pax": 324
-        }
-    },
-    "나가사키": {
-        "1h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "2h": {
-            "flights": 0,
-            "pax": 0
         },
         "3h": {
-            "flights": 0,
-            "pax": 0
-        }
-    },
-    "다카마쓰": {
-        "1h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "2h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "3h": {
-            "flights": 2,
-            "pax": 324
-        }
-    },
-    "가고시마": {
-        "1h": {
-            "flights": 1,
-            "pax": 162
-        },
-        "2h": {
-            "flights": 0,
-            "pax": 0
-        },
-        "3h": {
-            "flights": 3,
-            "pax": 486
+            "flights": 6,
+            "pax": 972
         }
     },
     "기타큐슈": {
@@ -237,20 +251,6 @@
             "pax": 0
         }
     },
-    "도쿄": {
-        "1h": {
-            "flights": 2,
-            "pax": 324
-        },
-        "2h": {
-            "flights": 7,
-            "pax": 1134
-        },
-        "3h": {
-            "flights": 4,
-            "pax": 648
-        }
-    },
     "나고야": {
         "1h": {
             "flights": 0,
@@ -261,11 +261,11 @@
             "pax": 0
         },
         "3h": {
-            "flights": 1,
-            "pax": 162
+            "flights": 0,
+            "pax": 0
         }
     },
-    "시즈오카": {
+    "니이가타": {
         "1h": {
             "flights": 0,
             "pax": 0
